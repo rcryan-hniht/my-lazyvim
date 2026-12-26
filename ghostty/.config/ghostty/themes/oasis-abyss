@@ -1,0 +1,35 @@
+# Oasis Abyss (Dark) - Official True Dark from oasis.nvim
+# Author: uhs-robert (synced with Neovim oasis.nvim)
+
+palette = 0=#000000
+palette = 8=#605c4d
+
+palette = 1=#ff7979
+palette = 9=#ffa0a0
+
+palette = 2=#7fcf78
+palette = 10=#a3e39a
+
+palette = 3=#f0e68c
+palette = 11=#f8b471
+
+palette = 4=#81c0ff
+palette = 12=#87ceeb
+
+palette = 5=#c695ff
+palette = 13=#d2adff
+
+palette = 6=#69c3aa
+palette = 14=#8ad3be
+
+palette = 7=#f5f5dc
+palette = 15=#fffff0
+
+foreground = #f5f5dc
+background = #000000
+
+selection-background = #1c1c1c
+selection-foreground = #f5f5dc
+
+cursor-color = #f0e68c
+cursor-text = #000000

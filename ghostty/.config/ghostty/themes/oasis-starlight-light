@@ -1,0 +1,35 @@
+# Oasis Starlight_light_3
+# Author: uhs-robert
+
+palette = 0=#484848
+palette = 8=#50463e
+
+palette = 1=#bc1313
+palette = 9=#bc1313
+
+palette = 2=#3b6837
+palette = 10=#386930
+
+palette = 3=#665f22
+palette = 11=#8b4f15
+
+palette = 4=#155fa8
+palette = 12=#24657f
+
+palette = 5=#7d2adc
+palette = 13=#7b2bdc
+
+palette = 6=#3a665a
+palette = 14=#386659
+
+palette = 7=#4a4a23
+palette = 15=#4a4a10
+
+foreground = #181811
+background = #f5f2ea
+
+selection-background = #e1d8c1
+selection-foreground = #181811
+
+cursor-color = #746b2e
+cursor-text = #f5f2ea

@@ -1,0 +1,29 @@
+# Oasis Starlight (Light - True Tone)
+# A warm-neutral, eye-soothing true-tone light theme inspired by ambient desert daylight and starlight.
+
+background = #faf7f2
+foreground = #1f242d
+cursor-color = #1c6eb3
+cursor-text = #faf7f2
+selection-background = #cbe2f7
+selection-foreground = #1f242d
+
+# Standard ANSI colors
+palette = 0=#ded9ce
+palette = 1=#c93b3b
+palette = 2=#257f49
+palette = 3=#b46e16
+palette = 4=#1c6eb3
+palette = 5=#8e4ca4
+palette = 6=#0d8990
+palette = 7=#4b5260
+
+# Bright ANSI colors
+palette = 8=#8b877c
+palette = 9=#db4848
+palette = 10=#2f9658
+palette = 11=#cf801c
+palette = 12=#2682d4
+palette = 13=#a358ba
+palette = 14=#119ea8
+palette = 15=#1f242d

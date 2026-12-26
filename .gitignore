@@ -1,0 +1,7 @@
+.DS_Store
+*.swp
+*.swo
+*.log
+*.bak*
+.omc/
+tmux/.config/tmux/plugins/

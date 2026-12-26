@@ -1,0 +1,35 @@
+# Oasis Abyss_light_3
+# Author: uhs-robert
+
+palette = 0=#383838
+palette = 8=#3f3731
+
+palette = 1=#9e1010
+palette = 9=#9e1010
+
+palette = 2=#31572e
+palette = 10=#2f5829
+
+palette = 3=#554f1c
+palette = 11=#744211
+
+palette = 4=#11508d
+palette = 12=#1e546a
+
+palette = 5=#691fbe
+palette = 13=#671fc0
+
+palette = 6=#31554c
+palette = 14=#2f564a
+
+palette = 7=#3a3a1b
+palette = 15=#3a3a0c
+
+foreground = #181811
+background = #ffffff
+
+selection-background = #d4d4d4
+selection-foreground = #181811
+
+cursor-color = #635c28
+cursor-text = #ffffff
